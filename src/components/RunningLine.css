@@ -1,0 +1,33 @@
+/* RunningLine.css */
+
+/* Container to clip overflowing text */
+.running-line-container {
+  overflow: hidden;
+  white-space: nowrap;
+  width: 100%;
+  background-color: aqua;
+  color: black;
+}
+
+/* Track that moves from right to left */
+.running-line {
+  display: inline-block;
+  color: black;
+  animation: running 100s linear infinite;
+}
+
+/* Individual text items */
+.running-text {
+  display: inline-block;
+  margin-right: 2rem; /* spacing between texts */
+}
+
+/* Animation keyframes */
+@keyframes running {
+  from {
+    transform: translateX(100%);
+  }
+  to {
+    transform: translateX(-100%);
+  }
+}
